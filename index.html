@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voice Wine Explorer</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Voice Wine Explorer</h1>
+    <h2>Enter your API key first!</h2>
+    <input id="apiKeyInput" placeholder="Enter your Groq API key" />
+    <h2>I will recommend the top3 wines by your requirement.</h2>
+    <h2>Feel free to ask how to choose gift!!</h2>
+    <button id="voiceBtn">Start speaking</button>
+    <div class="box">
+      <h2>Your Question</h2>
+      <p id="questionText">Nothing</p>
+    </div>
+    <div class="box">
+      <h2>Answer</h2>
+      <p id="answerText">Answer after speaking</p>
+    </div>
+    <div id="resultsContainer"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
